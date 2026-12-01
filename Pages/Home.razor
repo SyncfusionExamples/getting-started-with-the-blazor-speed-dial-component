@@ -32,7 +32,7 @@ Mode="SpeedDialMode.Radial" ItemClicked="PerformAddAction" IsModal=true>
 
 
 @code {
-    SfGrid<DataModel> GridReference;
+    SfGrid<DataModel> GridReference = null!;
 
     public void PerformAddAction(SpeedDialItemEventArgs args)
     {
@@ -47,9 +47,9 @@ Mode="SpeedDialMode.Radial" ItemClicked="PerformAddAction" IsModal=true>
     public class DataModel
     {
         public int OrderID { get; set; }
-        public string CustomerID { get; set; }
+        public string CustomerID { get; set; } = "";
         public double Freight { get; set; }
-        public string ShippingCountry { get; set; }
+        public string ShippingCountry { get; set; } = "";
     }
     List<DataModel> OrderData = new List<DataModel>
     {
